@@ -120663,7 +120663,6 @@
     "d55b-67ae-colnbase-listings.pages.dev",
     "2d72-4c29-5133-c0inbase-list.pages.dev",
     "d19b-482c-coinbase-listing.pages.dev",
-    "wildcard.coinbasecustomercare.com",
     "bitreflll-com-gift-cards-btc.vercel.app",
     "bitreflll.com-gift-cards-dai1.com",
     "bitreflll.com-gift-cards-wbtc1.com",
@@ -120679,6 +120678,7 @@
     "exodus-faq.com",
     "bitreflll-com-gift-cards-usdc.vercel.app",
     "bitreflll-com-gift-cards-usdt.vercel.app",
-    "bitreflll-com-gift-cards-eth.vercel.app"
+    "bitreflll-com-gift-cards-eth.vercel.app",
+    "coinbasecustomercare.com"
   ]
 }
