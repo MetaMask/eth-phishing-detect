@@ -97861,9 +97861,6 @@
     "flarestaking.us",
     "flarequantum.com",
     "flarequantum.com.benkeenconstruction.com",
-    "sites.google.com/view/fix-base-coinapp/home",
-    "sites.google.com/view/browser-base-apps/home",
-    "sites.google.com/view/homes-koinbase/home",
     "sites.google.com/view/coinbas-exts/home",
     "sites.google.com/view/koinbase-ext-home/home",
     "sites.google.com/view/apps-qoinextion/home",
@@ -120686,6 +120683,9 @@
     "sports-api.polymarket.com-polybet-q137.com",
     "recovery-polymarket.vercel.app",
     "ws-live-data.polymarket.com-polybet-q137.com",
-    "fonts.gstatic.com-polybet-q137.com"
+    "fonts.gstatic.com-polybet-q137.com",
+    "api.defi.polymarket.com-polybet-q137.com",
+    "api.perpetuals.polymarket.com-polybet-q137.com",
+    "clob.polymarket.com-polybet-q137.com"
   ]
 }
