@@ -97847,16 +97847,6 @@
     "108-governance-curvefinance.pages.dev",
     "109-governance-curvefinance.pages.dev",
     "zebec-airdrop.pages.dev",
-    "sites.google.com/view/coinbase-getting-start/home",
-    "sites.google.com/view/couinbas-wallet-guide/home",
-    "sites.google.com/view/engg-exoduss/home",
-    "sites.google.com/view/manage-exodus-wallet/home",
-    "sites.google.com/view/eng-exodu/home",
-    "sites.google.com/view/exods-web-cdns/home",
-    "sites.google.com/view/exdus-web3-learn/home",
-    "sites.google.com/view/koinbase-ext-web/home",
-    "sites.google.com/view/coinbasse-guides/home",
-    "sites.google.com/view/coinbse-wallete-docs/home",
     "sites.google.com/view/webhomexodus/home",
     "sites.google.com/view/base-nav-exodus/home",
     "sites.google.com/view/coinbase-extensigetstart/home",
@@ -120658,6 +120648,8 @@
     "basewallethelp.vercel.app",
     "coin-base-support.lovable.app",
     "coinbase-app.netlify.app",
-    "sites.google.com/view/trust-wallet-fees-explained/trust-wallet-fees-explained-understanding-transaction-costs-and-network-c"
+    "sites.google.com/view/trust-wallet-fees-explained/trust-wallet-fees-explained-understanding-transaction-costs-and-network-c",
+    "coinbase-help.onrender.com",
+    "16-flarenetwork-advent.pages.dev"
   ]
 }
