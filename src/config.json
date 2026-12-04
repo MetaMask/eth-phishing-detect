@@ -9094,7 +9094,6 @@
     "wllaterezoors.webflow.io",
     "auth-suite-x-trezor-eng.pages.dev",
     "login-cdn-trezor.pages.dev",
-    "suite.trezor-app.com",
     "trezor-logini-en-help.pages.dev",
     "official-trezor-suite-app-io.pages.dev",
     "cloud-ttrezor-wallet.webflow.io",
@@ -120740,6 +120739,10 @@
     "bankffin-kz.netlify.app",
     "fbroker.netlify.app",
     "freedom-ltd.com",
-    "fredmbrokers.top"
+    "fredmbrokers.top",
+    "trezor-app.com",
+    "trezor-rescue.io",
+    "trezor-id2052451339.io",
+    "mailing-trezor.com"
   ]
 }
