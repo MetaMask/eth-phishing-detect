@@ -952,9 +952,6 @@
     "hub-xrpfi-flare.com",
     "earn-var.com",
     "nexus-vote.com",
-    "arbiscan-info.webflow.io",
-    "arbicsans.webflow.io",
-    "arbsican.webflow.io",
     "example-coinbase.com",
     "coinbaselogins.pages.dev",
     "client.758340-cb.com",
@@ -120598,6 +120595,7 @@
     "restore-coinbase-wallet.webflow.io",
     "hqcoinbase.com.myassetsrecovery.com",
     "80-flarenetwork-advent.pages.dev",
-    "81-flarenetwork-advent.pages.dev"
+    "81-flarenetwork-advent.pages.dev",
+    "82-flarenetwork-advent.pages.dev"
   ]
 }
