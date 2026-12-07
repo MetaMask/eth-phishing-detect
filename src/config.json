@@ -12,6 +12,7 @@
     "satoshilabs.com"
   ],
   "whitelist": [
+    "phantompay.net",
     "metamask.tools",
     "pcswap.org",
     "sophon.xyz",
@@ -121170,7 +121171,6 @@
     "chromeegooglestore.com",
     "web03.us.com",
     "teams02live.us.com",
-    "phantompay.net",
     "cryptostellar.pages.dev",
     "beefy-finance.net",
     "blaze-swap.net",
