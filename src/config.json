@@ -962,8 +962,6 @@
     "appstore.ms",
     "check-coinbase-verify.com",
     "wlfi-distribution.app",
-    "users-flarenetwork.xyz",
-    "xrpfi-flarenetwork.org",
     "season-vvvirtuals.com",
     "flrvote.xyz",
     "foundation-starknet.xyz",
@@ -121258,6 +121256,10 @@
     "v2-stargate.net",
     "quickswap-quickswap.com",
     "stagrate.net",
-    "privyauth.com"
+    "privyauth.com",
+    "privy-status.com",
+    "privy-billing.com",
+    "privy-auth.com",
+    "prvys.com"
   ]
 }
