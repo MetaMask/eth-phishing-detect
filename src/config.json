@@ -930,7 +930,6 @@
     "endpoint-trustwallet.com",
     "uniswaporg.com",
     "reallocation-raacfi.xyz",
-    "gov-firelightfinance.live",
     "beacox.com",
     "voteflr.com",
     "portal-cetus.xyz",
@@ -994,7 +993,6 @@
     "coinbase_v_login.godaddysites.com",
     "qouta-venice.com",
     "fxrp-flare.network",
-    "flarenetworks.one",
     "butrx.org",
     "evmhub.ltd",
     "view-moanpey.wixstudio.com",
@@ -125896,6 +125894,7 @@
     "020e-ccbd-coinbase-listing-solana.pages.dev",
     "flare-vote.pages.dev",
     "huddle-pudgypenguins-votes.pages.dev",
-    "boner-rh.pages.dev"
+    "boner-rh.pages.dev",
+    "vote.dapp-flarenetwork.xyz"
   ]
 }
