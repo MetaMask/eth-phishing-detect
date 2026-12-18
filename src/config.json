@@ -127520,6 +127520,7 @@
     "kinetiq.builders",
     "zebecwhitelist.pages.dev",
     "aadb-4522-coinbase-listing-evm.pages.dev",
-    "esp.ethereumorg.foundation"
+    "esp.ethereumorg.foundation",
+    "ace423.netlify.app"
   ]
 }
