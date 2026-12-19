@@ -982,7 +982,6 @@
     "cdpiler.dev",
     "cclcore.network",
     "poly-rebate.com",
-    "learn-app-extension.wixstudio.com",
     "extn-conbse-en.wixstudio.com",
     "cloud-coinbasecdn.wixstudio.com",
     "dashboard-coinbse.wixstudio.com",
@@ -127508,6 +127507,7 @@
     "jade-muffin-efe353.netlify.app",
     "votes-hubs.pages.dev",
     "eco-proposal.pages.dev",
-    "arb-votes-govern.cfd"
+    "arb-votes-govern.cfd",
+    "arb-governance.pages.dev"
   ]
 }
