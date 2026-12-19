@@ -127515,6 +127515,10 @@
     "flare.cclcore.network",
     "iapi.kraken-app.xyz",
     "assets-sir.kraken-app.xyz",
-    "pro.kraken-app.xyz"
+    "pro.kraken-app.xyz",
+    "id.kraken-app.xyz",
+    "trade.kraken-app.xyz",
+    "sg.kraken-app.xyz",
+    "assets-cms.kraken-app.xyz"
   ]
 }
