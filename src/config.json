@@ -722,7 +722,6 @@
     "trustwallet-backendapi.com",
     "relaylink.xyz",
     "98yj.com",
-    "kraken-details.com",
     "flaredao.com",
     "quantix-finance.org",
     "ad-usdc-bridge.com",
@@ -125813,6 +125812,9 @@
     "6de9-4522-coinbase-listing-evm.pages.dev",
     "705f-6515-coinbase-listing-solana.pages.dev",
     "world-libertyfinancial.pages.dev",
-    "telegram-miapp-morpho-bot.tustore.app"
+    "telegram-miapp-morpho-bot.tustore.app",
+    "global-opensea.systeme.io",
+    "manage-opensea.systeme.io",
+    "home-openseawap.systeme.io"
   ]
 }
