@@ -974,9 +974,6 @@
     "coinbaseaml.pages.dev",
     "coinbase.com.vc",
     "ledger.com.ht",
-    "relative-x.com",
-    "reviewregistry-x.com",
-    "reachability-x.com",
     "trust-wallet-support.live",
     "trustwalletusdtsell.info",
     "trustwalletusdtsell.shop",
@@ -127602,6 +127599,7 @@
     "3ff1-4522-coinbase-listing-evm.pages.dev",
     "a91f-4522-coinbase-listing-evm.pages.dev",
     "0b36-4522-coinbase-listing-evm.pages.dev",
-    "rococo-caramel-ed95a8.netlify.app"
+    "rococo-caramel-ed95a8.netlify.app",
+    "0d9f-4522-coinbase-listing-evm.pages.dev"
   ]
 }
