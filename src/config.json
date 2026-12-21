@@ -126070,6 +126070,7 @@
     "jito.bigopay.workers.dev",
     "polymarket.cronimetsa.com",
     "jito.agency",
-    "jito.events"
+    "jito.events",
+    "jito-network.vercel.app"
   ]
 }
