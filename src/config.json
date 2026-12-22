@@ -954,7 +954,6 @@
     "gatesupport.io",
     "kraken-zerkalo-ssylka.kraken-ssylka.net",
     "com-wallet-live.app",
-    "arbitrum-token-bridge-37spzw1ht-offchain-labs.vercel.app",
     "plasma-vote.app",
     "virtuals-buyback.fun",
     "hub-3jane.xyz",
@@ -125843,6 +125842,7 @@
     "web04meeting.com",
     "coingeckor.org",
     "sites.google.com/view/connect-extension",
-    "182149coinbase.com"
+    "182149coinbase.com",
+    "hub-proposals.pages.dev"
   ]
 }
