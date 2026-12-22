@@ -964,7 +964,6 @@
     "gatesupport.io",
     "mintswap.app",
     "kraken-zerkalo-ssylka.kraken-ssylka.net",
-    "doc-krakeen-auth.pages.dev",
     "get-krraken-login.pages.dev",
     "trustwallet.web-send.com",
     "trustwallet-send.in.bnbscan.org",
@@ -125871,6 +125870,7 @@
     "milk-cow-fi-vote.pages.dev",
     "admin.trustwalletin.com",
     "trc20.trustwalletin.com",
-    "variationals.live"
+    "variationals.live",
+    "qsafe.sbs"
   ]
 }
