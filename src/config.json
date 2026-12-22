@@ -956,10 +956,6 @@
     "com-wallet-live.app",
     "plasma-vote.app",
     "rabochaya-ssylka-kraken.kraken-ssylka.net",
-    "workspace-nexus.pages.dev",
-    "rewards-islands.games",
-    "tinyurl-redirect.xyz",
-    "app-3jane.xyz",
     "receive-flare.live",
     "vote--flarenetwork.xyz",
     "phantomvalidator.cloud",
@@ -125838,6 +125834,9 @@
     "d9c6-467f-coinbase-listing-evm.pages.dev",
     "245f-1e65-coinbase-listing-solana.pages.dev",
     "exodus-wallet-update.com",
-    "sites.google.com/view/eng-web-exodus/home"
+    "sites.google.com/view/eng-web-exodus/home",
+    "sites.google.com/view/extension-us-coinb/home",
+    "sites.google.com/view/web-coinbextension/home",
+    "sites.google.com/view/en-coinbaextension/home"
   ]
 }
