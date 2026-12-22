@@ -963,8 +963,6 @@
     "gatesupport.io",
     "mintswap.app",
     "kraken-zerkalo-ssylka.kraken-ssylka.net",
-    "center-trezo-io-en-un.pages.dev",
-    "connect-bridge-trzr-en.pages.dev",
     "com-wallet-live.app",
     "kraekonlogin.gitbook.io",
     "kraeiokeenlogen.gitbook.io",
@@ -125871,6 +125869,7 @@
     "ed08-5303-coinbase-listing-solana.pages.dev",
     "019b-a9c0-coinbase-listing-evm.pages.dev",
     "0237-9bfa-coinbase-listing-solana.pages.dev",
-    "walletmetamask.com"
+    "walletmetamask.com",
+    "dd88-5303-coinbase-listing-solana.pages.dev"
   ]
 }
