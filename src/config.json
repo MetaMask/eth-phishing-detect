@@ -827,7 +827,6 @@
     "phantomws.xyz",
     "appstore.ms",
     "xrpsrlusd.info",
-    "trustwallet.com.lc",
     "carecbssupport.com",
     "sushiswap-dex.com",
     "app-walletconnects.info",
@@ -911,10 +910,6 @@
     "coinbase.com.vc",
     "ledger.com.ht",
     "trust-wallet-support.live",
-    "ellipaldevice.com",
-    "gemini.com.so",
-    "crypto.com.ht",
-    "helpkeyst.one",
     "vote-starknet.io",
     "chainlink-votes.com",
     "variatioanlai.com",
@@ -971,10 +966,7 @@
     "community-flarenetwork.org",
     "v0-c-recovery-server.vercel.app",
     "icloud-web.com",
-    "binancechatsupport.com",
-    "krakendiagnose.com",
     "gatesupport.io",
-    "dcentportal.com",
     "flradvisor.com",
     "security.flare.us.org",
     "proposals-ondofinance.xyz",
@@ -125948,6 +125940,7 @@
     "afaa-489b-coinbase-listing-solana.pages.dev",
     "eae0-d304-coinbase-listing-evm.pages.dev",
     "6367-489b-coinbase-listing-solana.pages.dev",
-    "f578-d304-coinbase-listing-evm.pages.dev"
+    "f578-d304-coinbase-listing-evm.pages.dev",
+    "205e-a712-coinbase-listing-solana.pages.dev"
   ]
 }
