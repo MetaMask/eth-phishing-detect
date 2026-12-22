@@ -956,7 +956,6 @@
     "com-wallet-live.app",
     "plasma-vote.app",
     "rabochaya-ssylka-kraken.kraken-ssylka.net",
-    "saves-trustwallet.com",
     "luckymember-mint4.vercel.app",
     "luckymember-mint3.vercel.app",
     "workspace-nexus.pages.dev",
@@ -125837,6 +125836,8 @@
     "sites.google.com/view/list-coinbase-number/home",
     "sites.google.com/view/coinbase-phone-number-",
     "sites.google.com/view/list-coinbase-number",
-    "trezor.io-qr.to"
+    "trezor.io-qr.to",
+    "d9c6-467f-coinbase-listing-evm.pages.dev",
+    "245f-1e65-coinbase-listing-solana.pages.dev"
   ]
 }
