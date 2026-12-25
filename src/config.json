@@ -987,7 +987,6 @@
     "receive-flarefoundation.xyz",
     "clearnet-zerkalo-kraken.kraken-ssylka.net",
     "ssylka-na-kraken-telegram.kraken-ssylka.net",
-    "aitrader-repo.vercel.app",
     "trezor-suite-start-us-cloud.typedream.app",
     "opensea-os2.pages.dev",
     "opensea-portal.pages.dev",
@@ -125749,6 +125748,8 @@
     "arb-dates-timeline.cfd",
     "trezorr-wallet.io",
     "trezor-walllet.io",
-    "lium-io.xyz"
+    "lium-io.xyz",
+    "evmdeploy.com",
+    "evmdeploy.pages.dev"
   ]
 }
