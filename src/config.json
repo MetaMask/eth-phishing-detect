@@ -1009,7 +1009,6 @@
     "info-hyperliquidx.live",
     "moonshot-listing-ses.netlify.app",
     "moonshot-listing-rcs.netlify.app",
-    "moonshot-listing-svs.netlify.app",
     "season-ventuals.live",
     "reallocations-re.xyz",
     "moonshot-listing-ajx.netlify.app",
@@ -125749,6 +125748,12 @@
     "sites.google.com/view/intro-homecoinbase/home",
     "sites.google.com/view/official-extension/home",
     "sites.google.com/view/coinbasextnsion/home",
-    "sites.google.com/view/intro-base-global/home"
+    "sites.google.com/view/intro-base-global/home",
+    "sites.google.com/view/pps-koinextn-base/home",
+    "sites.google.com/view/apps-extn-qoinbase/home",
+    "sites.google.com/view/base-app-extensions/home",
+    "sites.google.com/view/qoinbase-wall/home",
+    "sites.google.com/view/extension-home-coin/home",
+    "sites.google.com/view/intro-base-ext/home"
   ]
 }
