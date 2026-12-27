@@ -1017,7 +1017,6 @@
     "quests-arcium.app",
     "get-arcium.app",
     "polymarket.com.bz",
-    "docview.pw",
     "faq-trezur-en-hard.typedream.app",
     "start-conect-en-trezor-io-start.typedream.app",
     "trezor-login-start-conect-us.typedream.app",
@@ -125396,6 +125395,7 @@
     "trustwallet-wallet.com",
     "trustwallet.com-web3.cc",
     "ravdium.lol",
-    "ravdium.my"
+    "ravdium.my",
+    "metamaskcustodial.com"
   ]
 }
