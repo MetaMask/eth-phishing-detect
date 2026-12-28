@@ -125290,7 +125290,6 @@
     "govtool.cardanoapi.io",
     "cardano-ada-com.pages.dev",
     "sale-surgecardano-com.pages.dev",
-    "app.freecardano.com",
     "cardanoquest.duckdns.org",
     "cardano-org-blq.pages.dev",
     "cardanogov.live",
@@ -125299,6 +125298,15 @@
     "adacardanostake.com",
     "org-cardano.net",
     "connect.cardano-node.online",
-    "wallet.cardano-node.online"
+    "wallet.cardano-node.online",
+    "cardanonews.pages.dev",
+    "cardanos.pages.dev",
+    "cardano-foundation-fe.vercel.app",
+    "borrow-cardano.com",
+    "freecardano.com",
+    "cardanocryptocasino.com",
+    "ada.stakingsrewards.pro",
+    "finland-cardano.com",
+    "cardanolite.pages.dev"
   ]
 }
