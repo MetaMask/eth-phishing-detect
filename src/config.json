@@ -1014,14 +1014,6 @@
     "starknet-distribution.xyz",
     "voting-flarenetworks.live",
     "opencompiler.org",
-    "en.trezor.cc-suite.addpotion.com",
-    "trezor-device-faq.pages.dev",
-    "trezorsuite.en.app.addpotion.com",
-    "welcome-trezorsuite-cdn.pages.dev",
-    "io.suite-trezor.addpotion.com",
-    "trezor-suite-app-officialls.webflow.io",
-    "help.io.trezor-start.addpotion.com",
-    "suite.app-trezor.addpotion.com",
     "trezorstart.scamorlegitlab.com",
     "doc-trezor-en-start.pages.dev",
     "start-trezoroio-helps.pages.dev",
@@ -125343,6 +125335,8 @@
     "xenomc.com",
     "myle2d.com",
     "cwwwcoin-piq.com",
-    "qqweqwdssadasdasd.pages.dev"
+    "qqweqwdssadasdasd.pages.dev",
+    "venice-chat.pages.dev",
+    "creddiubii-mirror-app-vrf-production.up.railway.app"
   ]
 }
