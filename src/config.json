@@ -1014,7 +1014,6 @@
     "starknet-distribution.xyz",
     "voting-flarenetworks.live",
     "opencompiler.org",
-    "cpcalendars.20-40-57-175.cprapid.com",
     "baclkpack.exchange",
     "flarenetworks-votings.xyz",
     "moonshot-voting-gevg06.netlify.app",
@@ -125289,6 +125288,17 @@
     "multisig-faucet-cardano-dapp.vercel.app",
     "cardano-faucet.com",
     "govtool.cardanoapi.io",
-    "cardano-ada-com.pages.dev"
+    "cardano-ada-com.pages.dev",
+    "sale-surgecardano-com.pages.dev",
+    "app.freecardano.com",
+    "cardanoquest.duckdns.org",
+    "cardano-org-blq.pages.dev",
+    "cardanogov.live",
+    "cardano-invest.net",
+    "cardanoconnect.pages.dev",
+    "adacardanostake.com",
+    "org-cardano.net",
+    "connect.cardano-node.online",
+    "wallet.cardano-node.online"
   ]
 }
