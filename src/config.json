@@ -1014,7 +1014,6 @@
     "starknet-distribution.xyz",
     "voting-flarenetworks.live",
     "opencompiler.org",
-    "baclkpack.exchange",
     "flarenetworks-votings.xyz",
     "moonshot-voting-gevg06.netlify.app",
     "moonshot-voting-hhsnfd.netlify.app",
@@ -125316,6 +125315,11 @@
     "cardano-tera.com",
     "cardano-ada.com",
     "cardanoaibot.com",
-    "cardano-crypto.com"
+    "cardano-crypto.com",
+    "meldcardano.top",
+    "cardanoviewer.com",
+    "cardanoexchange.org",
+    "cardanoscan-admin-dashboard.pages.dev",
+    "ada.beefyapp.biz"
   ]
 }
