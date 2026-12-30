@@ -49,7 +49,7 @@ removeDomains(config, "allowlist", ["crypto-phishing-site.tld"]);
 
 ## Safeguards
 
-We maintain a list of domains pulled from various sources in `test/resources`. Each file is plaintext with one host per domain. These domains are used to reduce the risk of false positives. If you need to block a domain that is featured on one of these lists, you'll need to add a bypass to `test/test-lists.ts`.
+We maintain a list of domains pulled from various sources in `test/resources`. Each file is plaintext with one host per line. These domains are used to reduce the risk of false positives. If you need to block a domain that is featured on one of these lists, you'll need to add a bypass to `test/test-lists.ts`.
 
 To update the lists, run `yarn update:lists`. Note that you'll need a CoinMarketCap Pro API key.
 
