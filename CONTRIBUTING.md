@@ -24,7 +24,7 @@ The `eth-phishing-detect` repository is organized as follows:
 -   `src/`: contains the source code and core logic for managing domain lists
 -   `src/config.json`: contains the domain lists, including Fuzzy list, allow list, and block list
 -   `test/`: contains test cases and test utilities
--   `docs/`: contains documentation and guidelines
+-   `doc/`: contains documentation and guidelines
 
 # Contribution Guidelines
 
