@@ -1037,11 +1037,6 @@
     "polymarket.vu",
     "dreamcash.network",
     "polymarket.com.se",
-    "home-coinbaaz.wixstudio.com",
-    "coibse-extensinio.wixstudio.com",
-    "extnsions-consbase.wixstudio.com",
-    "oauth-base-extension.wixstudio.com",
-    "coiinbaseappsextensi.wixstudio.com",
     "trrezorsuite.typedream.app",
     "trezor-bridge-wallet.typedream.app",
     "public-bridge-trezr.typedream.app",
@@ -124156,6 +124151,7 @@
     "rainbet-bg.com",
     "rainbetnorge.com",
     "rainbettt.com",
-    "polymarket-trade-my-canary.pages.dev"
+    "polymarket-trade-my-canary.pages.dev",
+    "trust-wallet-balance-report.pages.dev"
   ]
 }
